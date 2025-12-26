@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Kusum Marketing</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Shop specific styles to match the theme */
+        .shop {
+            padding: 5rem 0;
+            background-color: #f9f9f9;
+        }
+        
+        .shop-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .product-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background-color: #eee;
+            border-radius: 8px;
+            margin-bottom: 1.5rem;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #888;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+
+        .product-description {
+            color: #666;
+            margin-bottom: 1rem;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-bp {
+            background: #e1f5fe;
+            color: #0288d1;
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+            display: inline-block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">Kusum Marketing</div>
+                <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="how-it-works.html">How It Works</a></li>
+                    <li><a href="levels.html">Levels</a></li>
+                    <li><a href="rewards.html">Rewards</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Shop Section -->
+    <section class="shop" id="shop">
+        <div class="container">
+            <h2 class="section-title">Our Products</h2>
+            <div class="shop-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <!-- Placeholder for product image -->
+                        <span>Product Image</span>
+                    </div>
+                    <div class="product-bp">5 BP</div>
+                    <h3>Wellness Kit</h3>
+                    <p class="product-description">Complete daily wellness supplement pack for your health needs.</p>
+                    <div class="product-price">₹1,499</div>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span>Product Image</span>
+                    </div>
+                    <div class="product-bp">3 BP</div>
+                    <h3>Immunity Booster</h3>
+                    <p class="product-description">Natural herbal blend to strengthen your immune system.</p>
+                    <div class="product-price">₹899</div>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span>Product Image</span>
+                    </div>
+                    <div class="product-bp">8 BP</div>
+                    <h3>Family Care Pack</h3>
+                    <p class="product-description">Essential healthcare products for the entire family.</p>
+                    <div class="product-price">₹2,499</div>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <span>Product Image</span>
+                    </div>
+                    <div class="product-bp">4 BP</div>
+                    <h3>Energy Drink Mix</h3>
+                    <p class="product-description">Instant energy boost with essential vitamins and minerals.</p>
+                    <div class="product-price">₹599</div>
+                    <button class="btn-primary">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="disclaimer">
+                    <h4>Disclaimer</h4>
+                    <p>
+                        The information provided on this website is for general informational 
+                        purposes only. Kusum Marketing does not guarantee any fixed income or 
+                        returns. All benefits and rewards are based on actual product sales and 
+                        team performance. Individual results may vary significantly based on 
+                        effort, market conditions, and individual sales ability. This is not 
+                        a get-rich-quick scheme. Success requires dedication, hard work, and 
+                        genuine product sales.
+                    </p>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2024 Kusum Marketing. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
